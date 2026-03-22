@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**Voidev027/Voidev027** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+i'm Void, a A cybersecurity student.
 
-Here are some ideas to get you started:
+I like to see how malware or scripts work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am currently learning Python and C, along with studying networking.
+
+I'm not currently doing freelance work or anything like that, but I plan to in the future.
+
+**Fun Facts:**
+- I like linux
+- I dont like windows
+- I like coffe ☕
